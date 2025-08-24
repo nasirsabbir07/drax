@@ -1,0 +1,15 @@
+[project]
+name = "drax"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.7"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai-whisper>=20250625",
+    "pvporcupine>=3.0.5",
+    "pyaudio>=0.2.14",
+    "python-dotenv>=1.1.1",
+    "pyttsx3>=2.99",
+    "torch>=2.8.0",
+]
